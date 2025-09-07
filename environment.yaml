@@ -1,0 +1,46 @@
+name: raven
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pytorch-cuda=11.8
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scipy
+  - scikit-learn
+  - transformers>=4.36.0
+  - huggingface-hub
+  - datasets
+  - accelerate
+  - protobuf
+  - pip:
+    - openai>=1.0.0
+    - transformers>=4.36.0
+    - tiktoken
+    - bitsandbytes>=0.40.0
+    - sentencepiece>=0.1.99
+    - peft>=0.4.0
+    - git+https://github.com/hiyouga/LLaMA-Factory.git
+    - tqdm>=4.66.0
+    - tenacity>=8.2.0
+    - nltk>=3.8.1
+    - sentence-transformers>=2.2.2
+    - vaderSentiment>=3.3.2
+    - textblob>=0.17.1
+    - wandb
+    - safetensors
+    - einops
+    - deepspeed
+    - jupyterlab
+    - notebook
+    - ipywidgets
+    - flake8
